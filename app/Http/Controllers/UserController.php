@@ -162,7 +162,7 @@ class UserController extends Controller
 
         $path = $file->storeAs('avatars/' . $userData['email'], $fileName, 'public');
 
-        $url = asset('storage/' . $path);
+        $url = asset('storage/app/public/' . $path);
 
         if (!empty($userData['avatar'])) {
             $relativePath = str_replace(asset('storage') . '/', '', $userData['avatar']);
